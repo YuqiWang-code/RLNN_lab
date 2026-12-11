@@ -1,0 +1,125 @@
+{
+  "version": "v4_frequency_followup",
+  "mode": "branch_replay",
+  "status": "completed",
+  "config": {
+    "seed": 0,
+    "search_seed": 1017,
+    "split": "train",
+    "test_path": "/home/hzeng/project/ZH/RLNN_lab/models/data/MIS_tensors/RB_small_train",
+    "precision": "fp32",
+    "num_k": 20,
+    "num_t": 100,
+    "checkpoint_baseline": null,
+    "checkpoint_tuned": null,
+    "checkpoint_mlp": null,
+    "checkpoint_message": null,
+    "checkpoint_f4": null,
+    "result_dir": "/home/hzeng/project/ZH/RLNN_lab/outputs/v4_frequency/followup/p2_branch/smoke_seed0",
+    "graphs": 3,
+    "models": [
+      "baseline",
+      "tuned",
+      "mlp",
+      "message",
+      "f4"
+    ],
+    "interventions": [
+      "full",
+      "no_low",
+      "no_high",
+      "gate_half",
+      "no_adapter"
+    ],
+    "alpha_scales": [],
+    "alpha_pairs": [],
+    "mode": "both",
+    "phases": [
+      0,
+      10,
+      25,
+      50,
+      75,
+      100
+    ],
+    "diagnostic_particles": 4,
+    "post": [
+      "none",
+      "pave"
+    ]
+  },
+  "seed": 0,
+  "precision": "fp32",
+  "split": "train",
+  "checkpoints": {
+    "baseline": "/home/hzeng/project/ZH/RLNN_lab/outputs/v2/none_seed0/checkpoints/best.pt",
+    "tuned": "/home/hzeng/project/ZH/RLNN_lab/outputs/v4_frequency/none_seed0/checkpoints/best.pt",
+    "mlp": "/home/hzeng/project/ZH/RLNN_lab/outputs/v4_frequency/v4a_mlp_seed0/checkpoints/best.pt",
+    "message": "/home/hzeng/project/ZH/RLNN_lab/outputs/v4_frequency/v4a_message_seed0/checkpoints/best.pt",
+    "f4": "/home/hzeng/project/ZH/RLNN_lab/outputs/v4_frequency/v4a_seed0/checkpoints/best.pt"
+  },
+  "started_at": "2026-11-09T06:23:26.991578+00:00",
+  "variants": {
+    "baseline": [
+      "baseline",
+      {}
+    ],
+    "tuned": [
+      "tuned",
+      {}
+    ],
+    "mlp": [
+      "mlp",
+      {}
+    ],
+    "message": [
+      "message",
+      {}
+    ],
+    "full": [
+      "f4",
+      {}
+    ],
+    "no_low": [
+      "f4",
+      {
+        "low_scale": 0.0
+      }
+    ],
+    "no_high": [
+      "f4",
+      {
+        "high_scale": 0.0
+      }
+    ],
+    "gate_half": [
+      "f4",
+      {
+        "gate": 0.5
+      }
+    ],
+    "no_adapter": [
+      "f4",
+      {
+        "low_scale": 0.0,
+        "high_scale": 0.0
+      }
+    ]
+  },
+  "random_protocol": "One x0 and 100 stacked per-step U tensors shared across variants; extra independent U for phase 100 only",
+  "precision_protocol": "Compare within precision; fp32 and fp16 use their original dtype-specific random streams",
+  "archive": "Per-particle minimum energy followed by one final A.3 decode; best legal set over K",
+  "same_state_source": "Frozen original RLNN baseline",
+  "same_state_reference": "Full F4 at the same teacher state",
+  "immediate_energy": "expected_joint_delta_energy is exact under independent Bernoulli flips; expected_sum_single_flip_delta_energy omits simultaneous-flip interactions",
+  "timing": "Replay and same-state timings are diagnostic costs, not official E2E timing",
+  "pave_checkpoint": "/home/hzeng/project/ZH/RLNN_lab/outputs/v3/stats_h1_seed0/checkpoints/best.pt",
+  "samples": 3,
+  "graph_ids": [
+    "graph_000000",
+    "graph_000001",
+    "graph_000002"
+  ],
+  "finished_at": "2026-11-09T06:23:47.531855+00:00",
+  "wall_time_s": 20.53973070718348
+}

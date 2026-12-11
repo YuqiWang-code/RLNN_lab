@@ -1,0 +1,12 @@
+/home/hzeng/project/ZH/RLNN_lab/models/mis_v1.py:14: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  ).to_sparse_csr()
+1/10 train graphs; 2 states
+2/10 train graphs; 4 states
+3/10 train graphs; 6 states
+4/10 train graphs; 8 states
+5/10 train graphs; 10 states
+6/10 train graphs; 12 states
+7/10 train graphs; 14 states
+8/10 train graphs; 16 states
+9/10 train graphs; 18 states
+10/10 train graphs; 20 states

@@ -1,0 +1,4 @@
+/home/hzeng/project/ZH/RLNN_lab/train_scripts/v4_frequency/check_utility_followup.py:29: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  adj = torch.sparse_coo_tensor(edges, torch.full((edges.shape[1],), .5, device=device), (7, 7)).to_sparse_csr()
+1/1 train graphs; 1 states
+{"status": "passed", "device": "cpu", "checks": ["R2 original paired-label semantics", "chunk sizes 1/7/256", "R2/4/8/16 shared prefixes", "candidate permutation", "unique stratified sampling", "exact single-flip energy", "split-half reliability", "graph-weighted summaries", "CLI CSV prefixes and repeat moments"]}

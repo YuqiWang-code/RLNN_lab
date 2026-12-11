@@ -1,0 +1,22 @@
+/home/hzeng/project/ZH/RLNN_lab/models/mis_v1.py:14: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  ).to_sparse_csr()
+1/20 graphs; 6 state/model observations; 3.6s
+2/20 graphs; 12 state/model observations; 5.6s
+3/20 graphs; 18 state/model observations; 7.7s
+4/20 graphs; 24 state/model observations; 9.8s
+5/20 graphs; 30 state/model observations; 12.4s
+6/20 graphs; 36 state/model observations; 14.8s
+7/20 graphs; 42 state/model observations; 17.1s
+8/20 graphs; 48 state/model observations; 19.1s
+9/20 graphs; 54 state/model observations; 21.4s
+10/20 graphs; 60 state/model observations; 23.8s
+11/20 graphs; 66 state/model observations; 25.9s
+12/20 graphs; 72 state/model observations; 28.1s
+13/20 graphs; 78 state/model observations; 29.8s
+14/20 graphs; 84 state/model observations; 32.2s
+15/20 graphs; 90 state/model observations; 34.3s
+16/20 graphs; 96 state/model observations; 36.5s
+17/20 graphs; 102 state/model observations; 38.8s
+18/20 graphs; 108 state/model observations; 41.0s
+19/20 graphs; 114 state/model observations; 43.5s
+20/20 graphs; 120 state/model observations; 45.7s

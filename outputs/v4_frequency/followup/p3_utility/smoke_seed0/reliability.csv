@@ -1,0 +1,15 @@
+graph_id,graph_index,seed,state_id,step,trajectory_model,continuation_model,candidate_sampling,R,candidate_group,candidates,pairs,non_tied_pairs,informative,nonzero_mean_fraction,positive_mean_fraction,zero_replicate_fraction,mean_gain_sem,half_spearman,half_top1_same,half_top1_set_jaccard,half_action_sign_agreement,half_joint_non_tied_pairs,half_direction_match_pairs,half_pair_direction_agreement,mean_gain,oracle_sample_gain
+graph_000000,0,0,B:graph_000000:t25,25,B,B,uniform,2,all,8,28,7,1,0.125,0.125,0.9375,0.0625,,0,0.125,0.875,0,0,,0.0625,0.5
+graph_000000,0,0,B:graph_000000:t25,25,B,B,uniform,2,selected_conflicted,1,0,0,0,0.0,0.0,1.0,0.0,,1,1.0,1.0,0,0,,0.0,0.0
+graph_000000,0,0,B:graph_000000:t25,25,B,B,uniform,2,selected_clear,1,0,0,0,0.0,0.0,1.0,0.0,,1,1.0,1.0,0,0,,0.0,0.0
+graph_000000,0,0,B:graph_000000:t25,25,B,B,uniform,2,unselected_one,1,0,0,0,0.0,0.0,1.0,0.0,,1,1.0,1.0,0,0,,0.0,0.0
+graph_000000,0,0,B:graph_000000:t25,25,B,B,uniform,2,unselected_many,5,10,4,1,0.20000000298023224,0.20000000298023224,0.8999999761581421,0.10000000149011612,,0,0.20000000298023224,0.800000011920929,0,0,,0.10000000149011612,0.5
+graph_000001,1,0,B:graph_000001:t25,25,B,B,uniform,2,all,8,28,0,0,0.0,0.0,1.0,0.0,,1,1.0,1.0,0,0,,0.0,0.0
+graph_000001,1,0,B:graph_000001:t25,25,B,B,uniform,2,selected_conflicted,1,0,0,0,0.0,0.0,1.0,0.0,,1,1.0,1.0,0,0,,0.0,0.0
+graph_000001,1,0,B:graph_000001:t25,25,B,B,uniform,2,unselected_many,7,21,0,0,0.0,0.0,1.0,0.0,,1,1.0,1.0,0,0,,0.0,0.0
+graph_000002,2,0,B:graph_000002:t25,25,B,B,uniform,2,all,8,28,7,1,0.125,0.0,0.9375,0.0625,,1,0.875,0.875,0,0,,-0.0625,0.0
+graph_000002,2,0,B:graph_000002:t25,25,B,B,uniform,2,selected_conflicted,1,0,0,0,0.0,0.0,1.0,0.0,,1,1.0,1.0,0,0,,0.0,0.0
+graph_000002,2,0,B:graph_000002:t25,25,B,B,uniform,2,selected_clear,1,0,0,0,0.0,0.0,1.0,0.0,,1,1.0,1.0,0,0,,0.0,0.0
+graph_000002,2,0,B:graph_000002:t25,25,B,B,uniform,2,unselected_one,1,0,0,0,0.0,0.0,1.0,0.0,,1,1.0,1.0,0,0,,0.0,0.0
+graph_000002,2,0,B:graph_000002:t25,25,B,B,uniform,2,unselected_many,5,10,4,1,0.20000000298023224,0.0,0.8999999761581421,0.10000000149011612,,1,0.800000011920929,0.800000011920929,0,0,,-0.10000000149011612,0.0
+graph_000002,2,0,B:graph_000002:t25,25,B,B,uniform,2,release_high,1,0,0,0,0.0,0.0,1.0,0.0,,1,1.0,1.0,0,0,,0.0,0.0

@@ -1,0 +1,67 @@
+{
+  "version": "v4_frequency_followup",
+  "mode": "profile",
+  "status": "completed",
+  "config": {
+    "seed": 0,
+    "search_seed": 1017,
+    "split": "train",
+    "test_path": "/home/hzeng/project/ZH/RLNN_lab/models/data/MIS_tensors/RB_small_train",
+    "precision": "fp16",
+    "num_k": 20,
+    "num_t": 100,
+    "checkpoint_baseline": null,
+    "checkpoint_tuned": null,
+    "checkpoint_mlp": null,
+    "checkpoint_message": null,
+    "checkpoint_f4": null,
+    "result_dir": "outputs/v4_frequency/followup/p4_profile/smoke_components_seed0",
+    "graphs": 2,
+    "warmup": 30,
+    "repeats": 1,
+    "component_iterations": 5,
+    "native_forward_repeats": 3,
+    "models": [
+      "baseline",
+      "tuned",
+      "mlp",
+      "message",
+      "f4"
+    ],
+    "post": [
+      "none",
+      "pave"
+    ],
+    "mode": "components"
+  },
+  "seed": 0,
+  "precision": "fp16",
+  "split": "train",
+  "checkpoints": {
+    "baseline": "/home/hzeng/project/ZH/RLNN_lab/outputs/v2/none_seed0/checkpoints/best.pt",
+    "tuned": "/home/hzeng/project/ZH/RLNN_lab/outputs/v4_frequency/none_seed0/checkpoints/best.pt",
+    "mlp": "/home/hzeng/project/ZH/RLNN_lab/outputs/v4_frequency/v4a_mlp_seed0/checkpoints/best.pt",
+    "message": "/home/hzeng/project/ZH/RLNN_lab/outputs/v4_frequency/v4a_message_seed0/checkpoints/best.pt",
+    "f4": "/home/hzeng/project/ZH/RLNN_lab/outputs/v4_frequency/v4a_seed0/checkpoints/best.pt"
+  },
+  "graph_ids": [
+    "graph_000000",
+    "graph_000001"
+  ],
+  "started_at": "2026-11-09T06:53:46.510420+00:00",
+  "device": "NVIDIA GeForce RTX 5090",
+  "exclusive_gpu_required": true,
+  "pave_checkpoint": "/home/hzeng/project/ZH/RLNN_lab/outputs/v3/stats_h1_seed0/checkpoints/best.pt",
+  "e2e_protocol": "Original eval_v2.search plus frozen v3 PAVE; no observer or in-step synchronization",
+  "timing": "Initial H2D and checkpoint/dataset loading excluded; CPU graph, topology, search, A.3, PAVE and feasibility included",
+  "microbenchmark": "Synchronized repeated functions on fixed same-state inputs; inclusive components overlap and must not be summed as E2E",
+  "component_validation": "Branch inputs, encoders and residual fusion match native inspect on the same cached sparse features, separately in FP32 and requested precision",
+  "native_numerics": "Independent CUDA sparse-GCN evaluations can differ; native repeat spread and decomposition-to-native differences are reported, not declared identical",
+  "components_state": "Common first-listed model trajectory at t=50, K20; A.3 input is its final energy archive",
+  "budget_protocol": "Run eval_v4_frequency.py separately with --time-budget-s 0.5; profiler does not alter deadline behavior",
+  "samples": 2,
+  "e2e_summary": [],
+  "peak_memory_mib": 74.77294921875,
+  "wall_time_s": 19.46452754084021,
+  "finished_at": "2026-11-09T06:54:05.975584+00:00"
+}

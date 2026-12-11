@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "split": "train",
+  "seed": 0,
+  "precision": "fp16",
+  "graph_ids": [
+    "graph_000000"
+  ],
+  "repeats": 1,
+  "K": 20,
+  "T": 100,
+  "mean_search_s": {
+    "baseline": 0.27051374688744545,
+    "v5a_mlp": 0.4782355618663132,
+    "v5a_message": 0.6790812062099576,
+    "v5a": 0.3829204090870917
+  }
+}
